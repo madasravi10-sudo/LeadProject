@@ -16,7 +16,7 @@ trigger accounttrigger4 on Account (after update) {
                     account acc = trigger.newmap.get(con.accountId);
                 con.phone=acc.phone;
                 con.fax=acc.fax;
-                 contactsToUpdate.add(con); 
+                contactsToUpdate.add(con); 
                }
             if(!contactsToUpdate.isempty()){
           update contactsToUpdate ;

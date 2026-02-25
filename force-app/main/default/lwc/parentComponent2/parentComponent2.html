@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Parent Component" class="slds-m-around_medium">
+        <div class="slds-m-around_medium">
+        <lightning-button 
+        label="send to child" 
+        onclick={sendMessage} 
+        variant="brand">
+    </lightning-button>
+    <br/>
+        <c-child-component2 message={childData}></c-child-component2>
+    </div>
+    </lightning-card>
+</template>

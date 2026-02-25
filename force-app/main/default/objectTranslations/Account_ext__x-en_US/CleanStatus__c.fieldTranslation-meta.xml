@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Clean Status --></label>
+    <name>CleanStatus__c</name>
+    <picklistValues>
+        <masterLabel>Different</masterLabel>
+        <translation><!-- Different --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>In Sync</masterLabel>
+        <translation><!-- In Sync --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Inactive</masterLabel>
+        <translation><!-- Inactive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Compared</masterLabel>
+        <translation><!-- Not Compared --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Found</masterLabel>
+        <translation><!-- Not Found --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reviewed</masterLabel>
+        <translation><!-- Reviewed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Select Match</masterLabel>
+        <translation><!-- Select Match --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Skipped</masterLabel>
+        <translation><!-- Skipped --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

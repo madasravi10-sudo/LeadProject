@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <email>madasravigoud10@gmail.com</email>
+    <name>Act fiber team</name>
+    <queueSobject>
+        <sobjectType>Lead_Extended__c</sobjectType>
+    </queueSobject>
+</Queue>
